@@ -1,52 +1,64 @@
 # 🚀 21K TECH SOLUTIONS
 
-**Engenharia de software de alta performance para resolver problemas reais do século 21.**
+**Enterprise AI Acceleration para empresas que querem operar no futuro agora.**
 
-A **21K TECH** é uma venture-builder e consultoria tecnológica que cria produtos digitais escaláveis nas áreas de saúde, viagens e crédito habitacional.
+A **21K TECH** é uma empresa de aceleração em Inteligência Artificial focada na criação de plataformas de AI Agents integradas end-to-end, automatizando operações complexas com o mínimo possível de *human in the loop*.
+
+Desenvolvemos infraestrutura inteligente para empresas que desejam escalar atendimento, operações, vendas, análise de dados e execução de processos através de agentes autônomos conectados aos seus sistemas internos.
 
 ---
 
-## 🛠️ Produtos
+## 🤖 Plataformas de AI Agents
 
-* **🌍 GlowUpClub**
-  Plataforma de turismo médico que conecta pacientes a especialistas internacionais com segurança e transparência.
+* **🧠 Enterprise AI Agents**
+  Ecossistemas de agentes de IA especializados que executam tarefas de ponta a ponta integrados com CRMs, ERPs, APIs, bancos de dados e canais de comunicação.
 
-* **✈️ Hack Viagens Club**
-  Curadoria inteligente de passagens aéreas com foco em economia e planejamento financeiro.
+* **⚡ Autonomous Operations**
+  Plataformas operacionais inteligentes capazes de automatizar fluxos complexos com tomada de decisão assistida por IA e supervisão humana mínima.
+
+* **🔗 AI Integration Layer**
+  Arquitetura unificada para conectar LLMs, workflows, sistemas legados, ferramentas SaaS e dados corporativos em uma única camada operacional.
 
 ---
 
 ## 💼 Serviços
 
-* Arquitetura Cloud (GCP)
-* Integração com Inteligência Artificial
-* Desenvolvimento Fullstack escalável
-* DevOps, CI/CD e Segurança
+* Arquitetura de Plataformas Enterprise AI
+* Desenvolvimento de Multi-Agent Systems
+* Automação End-to-End com IA
+* Integração de LLMs e AI Workflows
+* AI Ops & Observability
+* Cloud Infrastructure & DevOps
+* Segurança, Governança e Escalabilidade
 
 ---
 
 ## 📐 Stack Tecnológica
 
 * **Frontend:** Next.js, Astro, Tailwind
-* **Backend:** FastAPI, Node.js
-* **Cloud:** GCP, Terraform
-* **Dados & IA:** PostgreSQL, APIs de IA
+* **Backend:** FastAPI, Node.js, Python
+* **AI Stack:** OpenAI, LangGraph, CrewAI, MCP, RAG Systems
+* **Cloud:** GCP, Kubernetes, Terraform
+* **Dados:** PostgreSQL, Vector Databases, BigQuery
+* **Infra:** Docker, CI/CD, Event-Driven Architecture
 
 ---
 
 ## 🌍 Visão
 
-Construir soluções onde a tecnologia deixa de ser barreira e passa a ser execução.
+Construir a infraestrutura operacional da nova economia orientada por Inteligência Artificial.
+
+Transformamos empresas em organizações AI-Native através de agentes inteligentes, automação contínua e sistemas autônomos escaláveis.
 
 ---
 
 ## 📫 Contato
 
-* Email: [contato@21k.tech](mailto:contato@21k.tech)
-* Website: 21k.tech
-* Blog 21k.tech.blog
+* Email: [ldp21k@outlook.com](mailto:ldp21k@outlook.com)
+
 
 ---
 
-**21K TECH SOLUTIONS**
-*Building the digital infrastructure of tomorrow, today.*
+# 21K TECH SOLUTIONS
+
+*Building autonomous AI infrastructure for the next generation of enterprises.*
